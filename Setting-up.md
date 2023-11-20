@@ -44,7 +44,7 @@ To run C code on the Raspberry Pi Pico, you'll need to set up the Raspberry Pi P
     )
 
     # Add pico_stdlib library which aggregates commonly used features
-    target_link_libraries(your_project_name pico_stdlib)
+    target_link_libraries(your_project_name pico_stdlib) # add any dependencies here
 
     # create map/bin/hex/uf2 file in addition to ELF.
     pico_add_extra_outputs(your_project_name)
