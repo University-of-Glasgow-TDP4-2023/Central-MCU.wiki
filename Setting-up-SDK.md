@@ -2,7 +2,7 @@
 
 To run C code on the Raspberry Pi Pico, you'll need to set up the Raspberry Pi Pico SDK and configure your development environment correctly. Follow these steps:
 
-## Install the Raspberry Pi Pico SDK (Linux only)
+## Install the Raspberry Pi Pico SDK (WSL/Linux only)
 
 - Ensure the Raspberry Pi Pico SDK is installed on your development machine.
 - SDK installation instructions and downloads can be found on the [Raspberry Pi Pico SDK GitHub page](https://github.com/raspberrypi/pico-sdk).
