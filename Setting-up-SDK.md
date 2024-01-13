@@ -16,9 +16,9 @@ To run C code on the Raspberry Pi Pico, you'll need to set up the Raspberry Pi P
 
 > NB: This has been done. `CMakeLists.txt` and `pico_sdk_import.cmake` have already been created in our repo. Continue from step 3.
 
-    1. Copy [pico_sdk_import.cmake](https://github.com/raspberrypi/pico-sdk/blob/master/external/pico_sdk_import.cmake) from the SDK into your project directory.
+2.1. Copy [pico_sdk_import.cmake](https://github.com/raspberrypi/pico-sdk/blob/master/external/pico_sdk_import.cmake) from the SDK into your project directory.
 
-    2. Setup a CMakeLists.txt like:
+2.2. Setup a CMakeLists.txt like:
 
 ```
     cmake_minimum_required(VERSION 3.13)
@@ -62,7 +62,7 @@ To run C code on the Raspberry Pi Pico, you'll need to set up the Raspberry Pi P
     $ cmake ..
 ```
 
-    When building for a board other than the Raspberry Pi Pico, you should pass -DPICO_BOARD=board_name to the cmake command above, e.g. cmake -DPICO_BOARD=pico_w .. to configure the SDK and build options accordingly for that particular board.
+> When building for a board other than the Raspberry Pi Pico, you should pass -DPICO_BOARD=board_name to the cmake command above, e.g. cmake -DPICO_BOARD=pico_w .. to configure the SDK and build options accordingly for that particular board.
 
 5. Make your target from the build directory you created
     ```make your_project_name```
