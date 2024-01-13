@@ -3,7 +3,8 @@
 Write your code, then add the following to your `CMakeLists.txt` (Change `your_project_name`, `source_file.c`, etc. as required):
     
 ```
-    # rest of your project
+    # rest of your commands here..
+
     add_executable(your_project_name
         source_file.c
         # Add more source files here if needed
